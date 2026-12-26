@@ -15,8 +15,6 @@ I've been writing code since I was 9. I was born in Iran, moved to Canada at 13,
 <a href="https://github.com/Am1r8/Cat-vaccine-automator"><img src="assets/cat-bot.svg" width="390" alt="Cat vaccine bot: checks a clinic's booking page until a date opens, then sends an email"></a>
 </p>
 
-I also made [Annondo](https://github.com/Am1r8/Annondo) with [encodeous](https://github.com/encodeous), an app for our high school's announcements.
-
 In 2021 I started 56 repos while I was learning. Most are small games and Chrome extensions, and they're still here if you scroll down far enough.
 
 [LinkedIn](https://www.linkedin.com/in/amir-soleimanian/) · [Instagram](https://www.instagram.com/am1r__8)
