@@ -6,7 +6,7 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/pearchy-light.svg"><img src="assets/pearchy-dark.svg" width="102" align="left" alt="A peach"></picture>
 
-**[Pearchy](https://pearchy.com)** is a food allergy app for Canada, now in beta. Show it a product and it matches it to your profile.
+**[Pearchy](https://pearchy.com)** is a food allergy app for Canada. A first group was invited to the beta in December 2026, and the waitlist is open at [pearchy.com](https://pearchy.com). It's built to match the product you show it against your allergy profile.
 
 <br clear="left">
 
